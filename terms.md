@@ -1,0 +1,47 @@
+---
+title: Terms of Use — Findit
+lang: en
+---
+
+# Findit Terms of Use
+
+_Last updated: 18 November 2026_
+
+By using Findit you accept these terms. Apple's [Licensed Application End User License Agreement (EULA)](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/) also applies.
+
+## The service
+
+Findit lets you record items, places and boxes, with photos, search, QR labels and cloud backup. The free plan allows up to 50 items and 3 QR labels. Findit Premium removes these limits.
+
+## Subscriptions
+
+- Findit Premium is a **monthly** or **yearly** subscription, charged to your Apple account when you confirm the purchase.
+- It **renews automatically** for the same period and price unless cancelled at least 24 hours before the end of the current period.
+- You can manage or cancel it in iPhone Settings → [your name] → Subscriptions. Cancellation takes effect at the end of the period already paid.
+- Prices are those shown in the app at the time of purchase, including taxes where applicable.
+- Refunds are handled by Apple under Apple's rules.
+- You can restore purchases in Settings → Restore purchases.
+
+## Your content
+
+What you store in Findit is yours. We use it only to show and sync it, as described in the [Privacy Policy](privacy.md). You are responsible for not storing unlawful content.
+
+## Availability
+
+We do our best to keep Findit running and your data safe, but we don't guarantee the service will always be available or error-free. We recommend not using Findit as the only record of high-value belongings.
+
+## Liability
+
+To the extent permitted by law, we are not liable for indirect losses arising from use of the app. Nothing in these terms limits rights you have under consumer protection law.
+
+## Ending use
+
+You can stop using Findit and delete your account at any time in Settings → Delete account and data. Deleting your account does not cancel an active Apple subscription: cancel it in iPhone Settings as well.
+
+## Changes and governing law
+
+We may update these terms; the date above shows the current version. Portuguese law applies, without prejudice to mandatory rules of your country of residence.
+
+## Contact
+
+Manuel — **krian8n@gmail.com**
