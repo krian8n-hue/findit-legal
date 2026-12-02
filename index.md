@@ -1,8 +1,8 @@
 ---
-title: Findit — Legal
+title: FindIt — Legal
 ---
 
-# Findit
+# FindIt
 
 **Português**
 - [Política de Privacidade](privacidade.md)

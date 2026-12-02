@@ -1,17 +1,17 @@
 ---
-title: Política de Privacidade — Findit
+title: Política de Privacidade — FindIt
 lang: pt
 ---
 
-# Política de Privacidade do Findit
+# Política de Privacidade do FindIt
 
 _Última atualização: 2 de dezembro de 2026_
 
-O Findit ("a app") ajuda-te a registar os teus objetos e onde os guardas. Esta política explica que dados são tratados, para quê, durante quanto tempo, quem os recebe e que direitos tens.
+O FindIt ("a app") ajuda-te a registar os teus objetos e onde os guardas. Esta política explica que dados são tratados, para quê, durante quanto tempo, quem os recebe e que direitos tens.
 
 ## Quem é o responsável
 
-**Manuel**, criador do Findit. Contacto: **krian8n@gmail.com**
+**Manuel**, criador do FindIt. Contacto: **krian8n@gmail.com**
 
 ## Que dados tratamos e para quê
 
@@ -44,9 +44,9 @@ Como em qualquer serviço na internet, os servidores dos fornecedores acima rece
 _Base legal: interesse legítimo (funcionamento e segurança do serviço)._
 
 **8. Câmara e fotografias**
-A câmara só é usada com a tua autorização, para fotografares objetos e leres etiquetas QR. Para escolheres uma foto da galeria, a app usa o seletor do iOS: o Findit recebe apenas a foto que escolheres e não tem acesso ao resto da tua fototeca. Ao guardar a foto, a app remove os metadados (por exemplo, a localização onde foi tirada).
+A câmara só é usada com a tua autorização, para fotografares objetos e leres etiquetas QR. Para escolheres uma foto da galeria, a app usa o seletor do iOS: o FindIt recebe apenas a foto que escolheres e não tem acesso ao resto da tua fototeca. Ao guardar a foto, a app remove os metadados (por exemplo, a localização onde foi tirada).
 
-**Não usamos inteligência artificial.** O Findit não envia os teus dados para serviços de IA. Se isso mudar, esta política é atualizada antes, com o nome do fornecedor e o que é enviado, e a app indica claramente o que for gerado por IA.
+**Não usamos inteligência artificial.** O FindIt não envia os teus dados para serviços de IA. Se isso mudar, esta política é atualizada antes, com o nome do fornecedor e o que é enviado, e a app indica claramente o que for gerado por IA.
 
 Não vendemos dados, não mostramos publicidade e não partilhamos dados com terceiros para marketing. Não fazemos tracking entre apps ou sites.
 
@@ -84,7 +84,7 @@ Tens direito de acesso, retificação, apagamento, limitação, portabilidade e 
 
 ## Crianças
 
-O Findit não se destina a crianças com menos de 13 anos e não recolhe intencionalmente dados de crianças.
+O FindIt não se destina a crianças com menos de 13 anos e não recolhe intencionalmente dados de crianças.
 
 ## Alterações
 
