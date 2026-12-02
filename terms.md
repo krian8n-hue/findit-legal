@@ -5,7 +5,7 @@ lang: en
 
 # Findit Terms of Use
 
-_Last updated: 18 November 2026_
+_Last updated: 2 December 2026_
 
 By using Findit you accept these terms. Apple's [Licensed Application End User License Agreement (EULA)](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/) also applies.
 
@@ -17,7 +17,7 @@ Findit lets you record items, places and boxes, with photos, search, QR labels a
 
 - Findit Premium is a **monthly** or **yearly** subscription, charged to your Apple account when you confirm the purchase.
 - It **renews automatically** for the same period and price unless cancelled at least 24 hours before the end of the current period.
-- You can manage or cancel it in iPhone Settings → [your name] → Subscriptions. Cancellation takes effect at the end of the period already paid.
+- You can manage or cancel it in Findit under Settings → Manage or cancel subscription, or in iPhone Settings → [your name] → Subscriptions. Cancellation takes effect at the end of the period already paid.
 - Prices are those shown in the app at the time of purchase, including taxes where applicable.
 - Refunds are handled by Apple under Apple's rules.
 - You can restore purchases in Settings → Restore purchases.

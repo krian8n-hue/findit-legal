@@ -5,7 +5,7 @@ lang: pt
 
 # Termos de Utilização do Findit
 
-_Última atualização: 18 de novembro de 2026_
+_Última atualização: 2 de dezembro de 2026_
 
 Ao usar o Findit aceitas estes termos. Aplicam-se também os [Termos de Licença de Aplicações da Apple (EULA)](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/).
 
@@ -17,7 +17,7 @@ O Findit permite registar objetos, locais e caixas, com fotografias, pesquisa, e
 
 - O Findit Premium é uma subscrição **mensal** ou **anual**, cobrada na tua conta Apple quando confirmas a compra.
 - **Renova-se automaticamente** pelo mesmo período e preço, salvo se a cancelares pelo menos 24 horas antes do fim do período em curso.
-- Podes gerir ou cancelar a subscrição nas Definições do iPhone → [o teu nome] → Subscrições. O cancelamento produz efeito no fim do período já pago.
+- Podes gerir ou cancelar a subscrição no Findit, em Definições → Gerir ou cancelar subscrição, ou nas Definições do iPhone → [o teu nome] → Subscrições. O cancelamento produz efeito no fim do período já pago.
 - Os preços são os indicados na app no momento da compra, com impostos incluídos quando aplicável.
 - Reembolsos são tratados pela Apple, segundo as regras da Apple.
 - Podes restaurar compras em Definições → Restaurar compras.

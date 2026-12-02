@@ -5,64 +5,80 @@ lang: en
 
 # Findit Privacy Policy
 
-_Last updated: 18 November 2026_
+_Last updated: 2 December 2026_
 
-Findit ("the app") helps you record your belongings and where you keep them. This policy explains what data is processed, why, where it is stored and what your rights are.
+Findit ("the app") helps you record your belongings and where you keep them. This policy explains what data is processed, why, for how long, who receives it and what your rights are.
 
 ## Who is responsible
 
 **Manuel**, creator of Findit. Contact: **krian8n@gmail.com**
 
-## What data we process
+## What data we process and why
 
 **1. The content you create**
-Names, notes, categories and photos of your items, and the names of your places and boxes. They are stored on your iPhone and copied to our cloud database (Supabase, servers in Ireland, EU) so you don't lose them and can see them on other devices. Only you can access them: each account can read only its own data.
+Names, notes, categories and photos of your items, the names of your places and boxes, and the history of where each item has been. They are stored on your iPhone and copied to our cloud database (Supabase, servers in Ireland, EU) so you don't lose them and can see them on other devices. Only you can access them: each account can read only its own data, and photos are kept in private storage.
+_Legal basis: performance of a contract (GDPR Art. 6(1)(b))._
 
 **2. An anonymous account**
 On first launch the app creates an anonymous account with a random identifier. We don't ask for your name, email or phone number.
+_Legal basis: performance of a contract._
 
 **3. Usage data (analytics)**
-We count events such as "opened the app", "finished the introduction", "viewed the plans", "subscribed" or "created an item", with simple numbers (for example, how many items you have). **We never send names, notes, photos or places.** We use PostHog, with servers in the EU, linked only to the anonymous identifier. We do not record the screen or your taps.
+We count events such as "opened the app", "finished the introduction", "viewed the plans", "subscribed" or "created an item", with simple numbers (for example, how many items you have). **We never send names, notes, photos or places.** We use PostHog, with servers in the EU, linked only to the anonymous identifier. We do not record the screen or your taps, and we have configured PostHog not to store your IP address.
+_Legal basis: legitimate interest in understanding how the app is used and improving it, with minimal data and no personal content._
 
 **4. Error reports**
-If the app crashes, we send a technical report (error type, app and iOS version, device model) through Sentry, with servers in the EU. It does not include your IP address, screenshots or your content.
+If the app crashes, we send a technical report (error type, app and iOS version, device model) through Sentry, with servers in the EU. It does not include screenshots or your content, and we have configured Sentry not to store your IP address.
+_Legal basis: legitimate interest in keeping the app working and secure._
 
 **5. Subscriptions**
-Purchases are made and charged by Apple. We never see or store your payment details. We use Superwall to show the plans and to know whether your subscription is active, using the anonymous identifier and technical device data (language, currency, iOS version).
+Purchases are made and charged by Apple. We never see or store your payment details. We use Superwall to show the plans and to know whether your subscription is active, using the anonymous identifier and technical device data (language, store country, currency, iOS version).
+_Legal basis: performance of a contract._
 
-**6. Camera and photos**
-The app accesses the camera and photos only with your permission, to photograph items and scan QR labels. Photos you choose are kept in Findit; others are not read.
+**6. App updates**
+To receive fixes without going through the App Store, the app checks Expo's update service (USA). Expo receives the app version, the operating system and a random installation identifier, used only to deliver the right update.
+_Legal basis: legitimate interest in fixing errors quickly._
 
-## Why we use data
+**7. Technical connection data**
+As with any internet service, the servers of the providers above receive your IP address when the app talks to them. It is used only to deliver the service and for security, and stays in those providers' technical logs only for a short time.
+_Legal basis: legitimate interest (operation and security of the service)._
 
-- To run the app and sync your data (performance of the contract).
-- To understand how the app is used, improve it and fix errors (legitimate interest, with minimal data and no personal content).
-- To manage your subscription (performance of the contract).
+**8. Camera and photos**
+The camera is used only with your permission, to photograph items and scan QR labels. To pick a photo from your library, the app uses the iOS photo picker: Findit receives only the photo you choose and has no access to the rest of your library. When saving the photo, the app removes its metadata (for example, where it was taken).
 
-We do not sell data, show ads, or share data with third parties for marketing.
+**We do not use artificial intelligence.** Findit does not send your data to AI services. If that changes, this policy will be updated first, naming the provider and what is sent, and the app will clearly label anything generated by AI.
 
-## Processors
+We do not sell data, show ads, or share data with third parties for marketing. We do not track you across apps or websites.
+
+## Who receives data (processors)
 
 | Service | Purpose | Location |
 |---|---|---|
-| Supabase | Database, files and accounts | EU (Ireland) |
+| Supabase | Database, photos and accounts | EU (Ireland) |
 | PostHog | Usage analytics | EU |
 | Sentry | Error reports | EU (Germany) |
 | Superwall | Plans and subscription status | USA |
+| Expo | App updates | USA |
 | Apple | Payments and App Store | Per Apple's policy |
 
 Transfers outside the EU rely on the European Commission's Standard Contractual Clauses or equivalent safeguards.
 
 ## How long we keep data
 
-We keep your data while you have an account. If you delete your account, your places, items and photos are deleted immediately from the cloud and your iPhone. Analytics and error data are kept for at most 12 months.
+- **Your content:** while you have an account.
+- **When you delete an item or replace its photo:** the name, notes, category and photo are deleted from your iPhone and the cloud at the next sync. Only a technical record without content (identifier and dates) remains, so the item also disappears from your other devices.
+- **When you delete your account:** your places, items, history and photos are deleted immediately from the cloud and your iPhone. Our database provider's automatic backups may contain this data until they expire, and are not used for anything else.
+- **Analytics and error reports:** at most 12 months. Once you delete your account, this data can no longer be linked to you, because the anonymous identifier no longer exists.
+- **Technical logs with IP addresses:** only for the short period set by each provider.
 
 ## Your rights
 
 You have the right to access, rectify, erase, restrict, port and object. You can:
 
+- **View, correct and delete your content** directly in the app.
 - **Delete your account and all data in the app:** Settings → Delete account and data.
-- Write to **krian8n@gmail.com** for any other request. We reply within 30 days.
+- Write to **krian8n@gmail.com** for any other request. We reply within 30 days. As the account is anonymous, we may ask for information that helps us find your data (for example, roughly when you installed the app).
+- Object to processing based on legitimate interest (analytics, error reports).
 - Lodge a complaint with your data protection authority (in Portugal, the CNPD, www.cnpd.pt).
 
 ## Children
