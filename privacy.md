@@ -23,9 +23,9 @@ _Legal basis: performance of a contract (GDPR Art. 6(1)(b))._
 On first launch the app creates an anonymous account with a random identifier. We don't ask for your name, email or phone number.
 _Legal basis: performance of a contract._
 
-**3. Usage data (analytics)**
-We count events such as "opened the app", "finished the introduction", "viewed the plans", "subscribed" or "created an item", with simple numbers (for example, how many items you have). **We never send names, notes, photos or places.** We use PostHog, with servers in the EU, linked only to the anonymous identifier. We do not record the screen or your taps, and we have configured PostHog not to store your IP address.
-_Legal basis: legitimate interest in understanding how the app is used and improving it, with minimal data and no personal content._
+**3. Usage data (statistics) — only if you agree**
+Statistics are **off by default** and only start if you turn them on (at the end of the introduction or in Settings → Privacy). You can turn them off at any time in the same place; the identifier stored on your iPhone for this purpose is then deleted. We count events such as "opened the app", "finished the introduction", "viewed the plans", "subscribed" or "created an item", with simple numbers (for example, how many items you have). **We never send names, notes, photos or places.** We use PostHog, with servers in the EU, linked only to the anonymous identifier. We do not record the screen or your taps, and we have configured PostHog not to store your IP address.
+_Legal basis: your consent (GDPR Art. 6(1)(a)), which you can withdraw at any time._
 
 **4. Error reports**
 If the app crashes, we send a technical report (error type, app and iOS version, device model) through Sentry, with servers in the EU. It does not include screenshots or your content, and we have configured Sentry not to store your IP address.
@@ -78,7 +78,8 @@ You have the right to access, rectify, erase, restrict, port and object. You can
 - **View, correct and delete your content** directly in the app.
 - **Delete your account and all data in the app:** Settings → Delete account and data.
 - Write to **krian8n@gmail.com** for any other request. We reply within 30 days. As the account is anonymous, we may ask for information that helps us find your data (for example, roughly when you installed the app).
-- Object to processing based on legitimate interest (analytics, error reports).
+- Withdraw consent for statistics in Settings → Privacy.
+- Object to processing based on legitimate interest (error reports, updates).
 - Lodge a complaint with your data protection authority (in Portugal, the CNPD, www.cnpd.pt).
 
 ## Children

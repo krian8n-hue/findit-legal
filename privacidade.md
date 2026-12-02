@@ -23,9 +23,9 @@ _Base legal: execução do contrato (art. 6.º, n.º 1, al. b) do RGPD)._
 Na primeira utilização, a app cria uma conta anónima com um identificador aleatório. Não te pedimos nome, email nem telefone.
 _Base legal: execução do contrato._
 
-**3. Dados de utilização (analytics)**
-Contamos eventos como "abriu a app", "terminou a introdução", "viu os planos", "subscreveu" ou "criou um objeto", com números simples (por exemplo, quantos objetos tens). **Nunca enviamos nomes, notas, fotografias nem locais.** Usamos o PostHog, com servidores na UE, associado apenas ao identificador anónimo. Não gravamos o ecrã nem os toques, e configurámos o PostHog para não guardar o teu endereço IP.
-_Base legal: interesse legítimo em perceber como a app é usada e melhorá-la, com dados mínimos e sem conteúdo pessoal._
+**3. Dados de utilização (estatísticas) — só se aceitares**
+As estatísticas estão **desligadas por omissão** e só começam se as ativares (no fim da introdução ou em Definições → Privacidade). Podes desligá-las a qualquer momento no mesmo sítio; nesse caso o identificador guardado no teu iPhone para este fim é apagado. Contamos eventos como "abriu a app", "terminou a introdução", "viu os planos", "subscreveu" ou "criou um objeto", com números simples (por exemplo, quantos objetos tens). **Nunca enviamos nomes, notas, fotografias nem locais.** Usamos o PostHog, com servidores na UE, associado apenas ao identificador anónimo. Não gravamos o ecrã nem os toques, e configurámos o PostHog para não guardar o teu endereço IP.
+_Base legal: o teu consentimento (art. 6.º, n.º 1, al. a) do RGPD), que podes retirar a qualquer momento._
 
 **4. Relatórios de erros**
 Se a app falhar, enviamos um relatório técnico (tipo de erro, versão da app e do iOS, modelo do dispositivo) através do Sentry, com servidores na UE. Não inclui capturas de ecrã nem o conteúdo da app, e configurámos o Sentry para não guardar o teu endereço IP.
@@ -78,7 +78,8 @@ Tens direito de acesso, retificação, apagamento, limitação, portabilidade e 
 - **Ver, corrigir e apagar o teu conteúdo** diretamente na app.
 - **Apagar a conta e todos os dados** na app: Definições → Apagar conta e dados.
 - Escrever para **krian8n@gmail.com** com qualquer outro pedido. Respondemos no prazo de 30 dias. Como a conta é anónima, podemos pedir-te informação que nos ajude a encontrar os teus dados (por exemplo, a data aproximada em que instalaste a app).
-- Opor-te ao tratamento baseado em interesse legítimo (estatísticas, relatórios de erros).
+- Retirar o consentimento para as estatísticas em Definições → Privacidade.
+- Opor-te ao tratamento baseado em interesse legítimo (relatórios de erros, atualizações).
 - Apresentar reclamação à autoridade de proteção de dados (em Portugal, a CNPD, www.cnpd.pt).
 
 ## Crianças
