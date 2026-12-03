@@ -5,7 +5,7 @@ lang: pt
 
 # Política de Privacidade do FindIt
 
-_Última atualização: 2 de dezembro de 2026_
+_Última atualização: 3 de dezembro de 2026_
 
 O FindIt ("a app") ajuda-te a registar os teus objetos e onde os guardas. Esta política explica que dados são tratados, para quê, durante quanto tempo, quem os recebe e que direitos tens.
 
@@ -24,7 +24,7 @@ Na primeira utilização, a app cria uma conta anónima com um identificador ale
 _Base legal: execução do contrato._
 
 **3. Dados de utilização (estatísticas) — só se aceitares**
-As estatísticas estão **desligadas por omissão** e só começam se as ativares (no fim da introdução ou em Definições → Privacidade). Podes desligá-las a qualquer momento no mesmo sítio; nesse caso o identificador guardado no teu iPhone para este fim é apagado. Contamos eventos como "abriu a app", "terminou a introdução", "viu os planos", "subscreveu" ou "criou um objeto", com números simples (por exemplo, quantos objetos tens). **Nunca enviamos nomes, notas, fotografias nem locais.** Usamos o PostHog, com servidores na UE, associado apenas ao identificador anónimo. Não gravamos o ecrã nem os toques, e configurámos o PostHog para não guardar o teu endereço IP.
+As estatísticas estão **desligadas por omissão** e só começam se as ativares (no fim da introdução, em «Ajudar a melhorar o FindIt», ou em Conta → Privacidade). Podes desligá-las a qualquer momento no mesmo sítio; nesse caso o identificador guardado no teu iPhone para este fim é apagado. Contamos eventos como "abriu a app", "terminou a introdução", "viu os planos", "subscreveu" ou "criou um objeto", com números simples (por exemplo, quantos objetos tens). **Nunca enviamos nomes, notas, fotografias nem locais.** Usamos o PostHog, com servidores na UE, associado apenas ao identificador anónimo. Não gravamos o ecrã nem os toques, e configurámos o PostHog para não guardar o teu endereço IP.
 _Base legal: o teu consentimento (art. 6.º, n.º 1, al. a) do RGPD), que podes retirar a qualquer momento._
 
 **4. Relatórios de erros**
@@ -76,9 +76,9 @@ As transferências para fora da UE baseiam-se nas Cláusulas Contratuais-Tipo da
 Tens direito de acesso, retificação, apagamento, limitação, portabilidade e oposição. Podes:
 
 - **Ver, corrigir e apagar o teu conteúdo** diretamente na app.
-- **Apagar a conta e todos os dados** na app: Definições → Apagar conta e dados.
+- **Apagar a conta e todos os dados** na app: Conta → Os teus dados → Apagar conta e dados.
 - Escrever para **krian8n@gmail.com** com qualquer outro pedido. Respondemos no prazo de 30 dias. Como a conta é anónima, podemos pedir-te informação que nos ajude a encontrar os teus dados (por exemplo, a data aproximada em que instalaste a app).
-- Retirar o consentimento para as estatísticas em Definições → Privacidade.
+- Retirar o consentimento para as estatísticas em Conta → Privacidade.
 - Opor-te ao tratamento baseado em interesse legítimo (relatórios de erros, atualizações).
 - Apresentar reclamação à autoridade de proteção de dados (em Portugal, a CNPD, www.cnpd.pt).
 

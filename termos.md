@@ -5,7 +5,7 @@ lang: pt
 
 # Termos de Utilização do FindIt
 
-_Última atualização: 2 de dezembro de 2026_
+_Última atualização: 3 de dezembro de 2026_
 
 Ao usar o FindIt aceitas estes termos. Aplicam-se também os [Termos de Licença de Aplicações da Apple (EULA)](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/).
 
@@ -20,7 +20,7 @@ O FindIt permite registar objetos, locais e caixas, com fotografias, pesquisa, e
 - Podes gerir ou cancelar a subscrição no FindIt, em Definições → Gerir ou cancelar subscrição, ou nas Definições do iPhone → [o teu nome] → Subscrições. O cancelamento produz efeito no fim do período já pago.
 - Os preços são os indicados na app no momento da compra, com impostos incluídos quando aplicável.
 - Reembolsos são tratados pela Apple, segundo as regras da Apple.
-- Podes restaurar compras em Definições → Restaurar compras.
+- Podes restaurar compras em Conta → Subscrição → Restaurar compras.
 
 ## O teu conteúdo
 
