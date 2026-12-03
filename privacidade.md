@@ -5,7 +5,7 @@ lang: pt
 
 # Política de Privacidade do FindIt
 
-_Última atualização: 3 de dezembro de 2026_
+_Última atualização: 3 de dezembro de 2026 (estatísticas detalhadas)_
 
 O FindIt ("a app") ajuda-te a registar os teus objetos e onde os guardas. Esta política explica que dados são tratados, para quê, durante quanto tempo, quem os recebe e que direitos tens.
 
@@ -24,7 +24,7 @@ Na primeira utilização, a app cria uma conta anónima com um identificador ale
 _Base legal: execução do contrato._
 
 **3. Dados de utilização (estatísticas) — só se aceitares**
-As estatísticas estão **desligadas por omissão** e só começam se as ativares (no fim da introdução, em «Ajudar a melhorar o FindIt», ou em Conta → Privacidade). Podes desligá-las a qualquer momento no mesmo sítio; nesse caso o identificador guardado no teu iPhone para este fim é apagado. Contamos eventos como "abriu a app", "terminou a introdução", "viu os planos", "subscreveu" ou "criou um objeto", com números simples (por exemplo, quantos objetos tens). **Nunca enviamos nomes, notas, fotografias nem locais.** Usamos o PostHog, com servidores na UE, associado apenas ao identificador anónimo. Não gravamos o ecrã nem os toques, e configurámos o PostHog para não guardar o teu endereço IP.
+As estatísticas estão **desligadas por omissão** e só começam se as ativares (no fim da introdução, em «Ajudar a melhorar o FindIt», ou em Conta → Privacidade). Podes desligá-las a qualquer momento no mesmo sítio; nesse caso o identificador guardado no teu iPhone para este fim é apagado. Contamos eventos como "abriu a app", "terminou a introdução", "criou um objeto", "criou um local ou uma caixa", "mudou um objeto de sítio", "fez uma pesquisa", "viu os planos" ou "subscreveu", com números simples (por exemplo, quantos objetos e caixas tens, ou quantos resultados teve uma pesquisa). Também contamos **de que tipo são os teus objetos**, mas só quando a categoria é uma das comuns de uma lista fixa (por exemplo, Ferramentas ou Eletrónica; qualquer outra conta apenas como "outra"), e **quais dos sítios sugeridos na introdução escolheste** (por exemplo, Garagem). **Nunca enviamos nomes, notas, fotografias, locais escritos por ti nem o que escreves na pesquisa.** Usamos o PostHog, com servidores na UE, associado apenas ao identificador anónimo. Não gravamos o ecrã nem os toques, e configurámos o PostHog para não guardar o teu endereço IP.
 _Base legal: o teu consentimento (art. 6.º, n.º 1, al. a) do RGPD), que podes retirar a qualquer momento._
 
 **4. Relatórios de erros**

@@ -5,7 +5,7 @@ lang: en
 
 # FindIt Privacy Policy
 
-_Last updated: 3 December 2026_
+_Last updated: 3 December 2026 (detailed statistics)_
 
 FindIt ("the app") helps you record your belongings and where you keep them. This policy explains what data is processed, why, for how long, who receives it and what your rights are.
 
@@ -24,7 +24,7 @@ On first launch the app creates an anonymous account with a random identifier. W
 _Legal basis: performance of a contract._
 
 **3. Usage data (statistics) — only if you agree**
-Statistics are **off by default** and only start if you turn them on (at the end of the introduction, under "Help improve FindIt", or in Account → Privacy). You can turn them off at any time in the same place; the identifier stored on your iPhone for this purpose is then deleted. We count events such as "opened the app", "finished the introduction", "viewed the plans", "subscribed" or "created an item", with simple numbers (for example, how many items you have). **We never send names, notes, photos or places.** We use PostHog, with servers in the EU, linked only to the anonymous identifier. We do not record the screen or your taps, and we have configured PostHog not to store your IP address.
+Statistics are **off by default** and only start if you turn them on (at the end of the introduction, under "Help improve FindIt", or in Account → Privacy). You can turn them off at any time in the same place; the identifier stored on your iPhone for this purpose is then deleted. We count events such as "opened the app", "finished the introduction", "created an item", "created a place or box", "moved an item", "searched", "viewed the plans" or "subscribed", with simple numbers (for example, how many items and boxes you have, or how many results a search had). We also count **what kind of items you have**, but only when the category is one of the common ones on a fixed list (for example, Tools or Electronics; anything else counts only as "other"), and **which of the places suggested in the introduction you picked** (for example, Garage). **We never send names, notes, photos, places you typed or what you type in the search.** We use PostHog, with servers in the EU, linked only to the anonymous identifier. We do not record the screen or your taps, and we have configured PostHog not to store your IP address.
 _Legal basis: your consent (GDPR Art. 6(1)(a)), which you can withdraw at any time._
 
 **4. Error reports**
