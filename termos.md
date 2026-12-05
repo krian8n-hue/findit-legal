@@ -5,19 +5,20 @@ lang: pt
 
 # Termos de Utilização do FindIt
 
-_Última atualização: 3 de dezembro de 2026_
+_Última atualização: 5 de dezembro de 2026_
 
 Ao usar o FindIt aceitas estes termos. Aplicam-se também os [Termos de Licença de Aplicações da Apple (EULA)](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/).
 
 ## O serviço
 
-O FindIt permite registar objetos, locais e caixas, com fotografias, pesquisa, etiquetas QR e cópia na nuvem. O plano gratuito permite até 50 objetos e 3 etiquetas QR. O FindIt Premium remove estes limites.
+O FindIt permite registar objetos, locais e caixas, com fotografias, pesquisa, etiquetas QR e cópia na nuvem. Sem subscrição, o FindIt funciona em modo de consulta: vês, pesquisas e podes apagar o que já guardaste. Para acrescentar, editar, mover e criar etiquetas QR é preciso o FindIt Premium.
 
 ## Subscrições
 
 - O FindIt Premium é uma subscrição **mensal** ou **anual**, cobrada na tua conta Apple quando confirmas a compra.
+- O plano **anual** pode incluir um **teste grátis** (14 dias), uma vez por conta Apple. No fim do teste, a subscrição começa a ser cobrada automaticamente, salvo se a cancelares pelo menos 24 horas antes de o teste acabar. Se cancelares durante o teste, não pagas nada.
 - **Renova-se automaticamente** pelo mesmo período e preço, salvo se a cancelares pelo menos 24 horas antes do fim do período em curso.
-- Podes gerir ou cancelar a subscrição no FindIt, em Definições → Gerir ou cancelar subscrição, ou nas Definições do iPhone → [o teu nome] → Subscrições. O cancelamento produz efeito no fim do período já pago.
+- Podes gerir ou cancelar a subscrição no FindIt, em Conta → Subscrição, ou nas Definições do iPhone → [o teu nome] → Subscrições. O cancelamento produz efeito no fim do período já pago.
 - Os preços são os indicados na app no momento da compra, com impostos incluídos quando aplicável.
 - Reembolsos são tratados pela Apple, segundo as regras da Apple.
 - Podes restaurar compras em Conta → Subscrição → Restaurar compras.

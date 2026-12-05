@@ -5,19 +5,20 @@ lang: en
 
 # FindIt Terms of Use
 
-_Last updated: 3 December 2026_
+_Last updated: 5 December 2026_
 
 By using FindIt you accept these terms. Apple's [Licensed Application End User License Agreement (EULA)](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/) also applies.
 
 ## The service
 
-FindIt lets you record items, places and boxes, with photos, search, QR labels and cloud backup. The free plan allows up to 50 items and 3 QR labels. FindIt Premium removes these limits.
+FindIt lets you record items, places and boxes, with photos, search, QR labels and cloud backup. Without a subscription, FindIt works in view-only mode: you can see, search and delete what you saved. Adding, editing, moving and creating QR labels need FindIt Premium.
 
 ## Subscriptions
 
 - FindIt Premium is a **monthly** or **yearly** subscription, charged to your Apple account when you confirm the purchase.
+- The **yearly** plan may include a **free trial** (14 days), once per Apple Account. When the trial ends, the subscription is charged automatically unless cancelled at least 24 hours before the trial ends. Cancel during the trial and you pay nothing.
 - It **renews automatically** for the same period and price unless cancelled at least 24 hours before the end of the current period.
-- You can manage or cancel it in FindIt under Settings → Manage or cancel subscription, or in iPhone Settings → [your name] → Subscriptions. Cancellation takes effect at the end of the period already paid.
+- You can manage or cancel it in FindIt under Account → Subscription, or in iPhone Settings → [your name] → Subscriptions. Cancellation takes effect at the end of the period already paid.
 - Prices are those shown in the app at the time of purchase, including taxes where applicable.
 - Refunds are handled by Apple under Apple's rules.
 - You can restore purchases in Account → Subscription → Restore purchases.
