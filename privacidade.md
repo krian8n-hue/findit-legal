@@ -5,7 +5,7 @@ lang: pt
 
 # Política de Privacidade do FindIt
 
-_Última atualização: 3 de dezembro de 2026 (estatísticas detalhadas)_
+_Última atualização: 7 de dezembro de 2026 (lista completa de estatísticas, proteção contra abusos)_
 
 O FindIt ("a app") ajuda-te a registar os teus objetos e onde os guardas. Esta política explica que dados são tratados, para quê, durante quanto tempo, quem os recebe e que direitos tens.
 
@@ -24,7 +24,7 @@ Na primeira utilização, a app cria uma conta anónima com um identificador ale
 _Base legal: execução do contrato._
 
 **3. Dados de utilização (estatísticas) — só se aceitares**
-As estatísticas estão **desligadas por omissão** e só começam se as ativares (no fim da introdução, em «Ajudar a melhorar o FindIt», ou em Conta → Privacidade). Podes desligá-las a qualquer momento no mesmo sítio; nesse caso o identificador guardado no teu iPhone para este fim é apagado. Contamos eventos como "abriu a app", "terminou a introdução", "criou um objeto", "criou um local ou uma caixa", "mudou um objeto de sítio", "fez uma pesquisa", "viu os planos" ou "subscreveu", com números simples (por exemplo, quantos objetos e caixas tens, ou quantos resultados teve uma pesquisa). Também contamos **de que tipo são os teus objetos**, mas só quando a categoria é uma das comuns de uma lista fixa (por exemplo, Ferramentas ou Eletrónica; qualquer outra conta apenas como "outra"), e **quais dos sítios sugeridos na introdução escolheste** (por exemplo, Garagem). **Nunca enviamos nomes, notas, fotografias, locais escritos por ti nem o que escreves na pesquisa.** Usamos o PostHog, com servidores na UE, associado apenas ao identificador anónimo. Não gravamos o ecrã nem os toques, e configurámos o PostHog para não guardar o teu endereço IP.
+As estatísticas estão **desligadas por omissão** e só começam se as ativares (no fim da introdução, em «Ajudar a melhorar o FindIt», ou em Conta → Privacidade). Podes desligá-las a qualquer momento no mesmo sítio; nesse caso o identificador guardado no teu iPhone para este fim é apagado. Contamos apenas estes eventos: "abriu a app", "terminou a introdução", "criou um objeto", "criou um local ou uma caixa", "mudou um objeto de sítio", "encontrou um objeto" (e se foi pela pesquisa, pela navegação, por um local ou por um QR), "fez uma pesquisa", "partilhou ou imprimiu uma etiqueta QR", "viu os planos", "subscreveu", "foi-lhe pedida uma avaliação na App Store" e "apagou a conta", com números simples (por exemplo, quantos objetos e caixas tens, ou quantos resultados teve uma pesquisa). Uma vez por semana enviamos também um resumo só com números: quantos objetos, locais e caixas tens, que percentagem dos objetos tem fotografia e categoria, e quantos objetos há de cada tipo da lista fixa acima. Também contamos **de que tipo são os teus objetos**, mas só quando a categoria é uma das comuns de uma lista fixa (por exemplo, Ferramentas ou Eletrónica; qualquer outra conta apenas como "outra"), e **quais dos sítios sugeridos na introdução escolheste** (por exemplo, Garagem). **Nunca enviamos nomes, notas, fotografias, locais escritos por ti nem o que escreves na pesquisa.** Usamos o PostHog, com servidores na UE, associado apenas ao identificador anónimo. Não gravamos o ecrã nem os toques, e configurámos o PostHog para não guardar o teu endereço IP.
 _Base legal: o teu consentimento (art. 6.º, n.º 1, al. a) do RGPD), que podes retirar a qualquer momento._
 
 **4. Relatórios de erros**
@@ -32,7 +32,7 @@ Se a app falhar, enviamos um relatório técnico (tipo de erro, versão da app e
 _Base legal: interesse legítimo em manter a app a funcionar e segura._
 
 **5. Subscrições**
-As compras são feitas e cobradas pela Apple. Nós não vemos nem guardamos os teus dados de pagamento. Usamos o Superwall para mostrar os planos e saber se a tua subscrição está ativa, através do identificador anónimo e de dados técnicos do dispositivo (idioma, país da loja, moeda, versão do iOS).
+As compras são feitas e cobradas pela Apple. Nós não vemos nem guardamos os teus dados de pagamento. Usamos o Superwall para mostrar os planos, saber se a tua subscrição está ativa e se tens direito ao período experimental grátis, através do identificador anónimo e de dados técnicos do dispositivo (idioma, país da loja, moeda, versão do iOS).
 _Base legal: execução do contrato._
 
 **6. Atualizações da app**
@@ -40,7 +40,7 @@ Para receber correções sem passar pela App Store, a app consulta o serviço de
 _Base legal: interesse legítimo em corrigir erros depressa._
 
 **7. Dados técnicos de ligação**
-Como em qualquer serviço na internet, os servidores dos fornecedores acima recebem o teu endereço IP quando a app comunica com eles. É usado apenas para entregar o serviço e para segurança, e só fica nos registos técnicos desses fornecedores durante pouco tempo.
+Como em qualquer serviço na internet, os servidores dos fornecedores acima recebem o teu endereço IP quando a app comunica com eles. É usado apenas para entregar o serviço e para segurança, e só fica nos registos técnicos desses fornecedores durante pouco tempo. Para proteger o serviço contra abusos, a nossa base de dados conta quantos pedidos cada conta e cada ligação fazem por minuto: o endereço IP nunca é guardado, só uma impressão digital cifrada e irreversível dele, e estes contadores são apagados ao fim de 24 horas.
 _Base legal: interesse legítimo (funcionamento e segurança do serviço)._
 
 **8. Câmara e fotografias**
@@ -70,6 +70,7 @@ As transferências para fora da UE baseiam-se nas Cláusulas Contratuais-Tipo da
 - **Quando apagas a conta:** os teus locais, objetos, histórico e fotografias são apagados de imediato da nuvem e do teu iPhone. As cópias de segurança automáticas do nosso fornecedor de base de dados podem conter estes dados até expirarem, e não são usadas para mais nada.
 - **Estatísticas e relatórios de erros:** no máximo 12 meses. Depois de apagares a conta, estes dados deixam de poder ser associados a ti, porque o identificador anónimo deixa de existir.
 - **Registos técnicos com endereço IP:** apenas o tempo curto definido por cada fornecedor.
+- **Contadores de proteção contra abusos:** 24 horas.
 
 ## Os teus direitos
 
